@@ -1,0 +1,15 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+nav a {
+  text-decoration: none;
+  margin-right: 15px;
+  color: #333;
+}
+
+button {
+  padding: 6px 12px;
+  cursor: pointer;
+}
